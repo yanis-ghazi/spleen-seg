@@ -1,0 +1,21 @@
+{
+  "evaluated_at": "2026-11-15T07:56:38",
+  "checkpoints": {
+    "unet2d": {
+      "path": "runs/unet2d/best.pt",
+      "sha256": "4c309bacc19161ba1ff832a6d8aa0b25fc9d73dd5ef70d5be4365625ae9ce7bb"
+    },
+    "unet3d": {
+      "path": "runs/unet3d/best.pt",
+      "sha256": "9ff7c3ff726cf55b9f2fd61c4f7da821f2f97766b60a98817c017a4a30be080d"
+    }
+  },
+  "patients": [
+    "spleen_16",
+    "spleen_19",
+    "spleen_3",
+    "spleen_56",
+    "spleen_63",
+    "spleen_9"
+  ]
+}

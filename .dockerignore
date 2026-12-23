@@ -1,0 +1,12 @@
+.git
+.github
+data
+cache
+runs
+results
+notebooks
+tests
+scripts
+src/spleentrain
+**/__pycache__
+*.pt

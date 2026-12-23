@@ -1,0 +1,23 @@
+{
+  "opset": 17,
+  "patch_shape": [
+    96,
+    96,
+    96
+  ],
+  "max_abs_logit_diff_random_patch": 2.5987625122070312e-05,
+  "volumes": [
+    {
+      "patient": "spleen_17",
+      "max_abs_prob_diff": 0.00015532970428466797,
+      "mask_disagreement_voxels": 0,
+      "mask_voxels": 28815
+    },
+    {
+      "patient": "spleen_28",
+      "max_abs_prob_diff": 0.0001932978630065918,
+      "mask_disagreement_voxels": 0,
+      "mask_voxels": 47225
+    }
+  ]
+}

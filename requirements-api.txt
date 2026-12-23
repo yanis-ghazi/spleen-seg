@@ -1,0 +1,8 @@
+numpy==2.5.4
+scipy==1.18.1
+nibabel==5.5.0
+pydicom==3.0.2
+onnxruntime==1.32.0
+fastapi==0.163.0
+uvicorn==0.54.0
+python-multipart==0.0.33

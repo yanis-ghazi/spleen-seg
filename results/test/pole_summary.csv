@@ -1,0 +1,3 @@
+model,patients_with_errors,mean_share_of_error_volume_in_outer_15pct_each_pole_or_beyond
+unet2d,6,0.33601346449480024
+unet3d,6,0.32290695269050596

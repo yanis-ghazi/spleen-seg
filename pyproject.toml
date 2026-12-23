@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spleenseg"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "nibabel", "pydicom"]
+
+[project.optional-dependencies]
+api = ["onnxruntime", "fastapi", "uvicorn", "python-multipart"]
+train = ["torch", "monai", "onnx", "onnxruntime", "matplotlib"]
+dev = ["pytest", "httpx", "onnx", "onnxruntime", "fastapi", "python-multipart"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "tests"]
+testpaths = ["tests"]
+markers = ["slow: end-to-end tests that train tiny models"]
